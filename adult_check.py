@@ -1,14 +1,10 @@
-# python
-# Phase 1: Conditional Thinking - Priya Kumari
+# Priya Day1: GATE Conditional Practice
 age = 20
 if age >= 18:
-    print("âœ… Adult - Vote kar sakte ho!")
+    print("âœ… Adult!")
 else:
-    print("ðŸ“š Bachcha - Padhai karo")
+    print("í³š Study!")
+is_rich = False
+if not is_rich:
+    print("í²ª GitHub profile ready!")
 
-# Boolean NOT example
-rich = False
-if not rich:
-    print("ðŸ’ª Mehnat karo Priya!")
-else:
-    print("ðŸ’° Enjoy karo")
